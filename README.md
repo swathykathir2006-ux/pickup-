@@ -1,2 +1,2 @@
-# quick-pickup
-customer facing responsive page
+# QUICK_PICKUP
+
